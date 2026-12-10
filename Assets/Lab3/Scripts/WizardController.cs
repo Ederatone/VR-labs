@@ -32,6 +32,8 @@ public class WizardController : MonoBehaviour
     private bool answered;
     private float startTime;
 
+    public event Action Finished;
+
     public int Score { get; private set; }
     public int Errors => questions.Length - Score;
     public float Duration { get; private set; }
@@ -124,6 +126,7 @@ public class WizardController : MonoBehaviour
         SetAnswersVisible(false);
         SetNext(true, "Restart");
         Debug.Log($"Wizard finished: score {Score}/{questions.Length}, errors {Errors}, time {Duration:0.0}s");
+        Finished?.Invoke();
     }
 
     private void SetAnswersVisible(bool visible)
