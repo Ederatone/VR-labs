@@ -47,7 +47,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: cf56c537-c0f7-41a9-9eb9-5a6ed241ccae
+  instanceId: 472003e9-714a-4d05-87e7-64c6c3b5adbd
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 1385936617054840496}
   - component: {fileID: 2002320233371501026}
   - component: {fileID: 8149056923163243482}
+  - component: {fileID: 3267118120681795643}
   m_Layer: 0
   m_Name: Part
   m_TagString: Untagged
@@ -294,3 +295,17 @@ MonoBehaviour:
   _kinematicWhileSelected: 1
   _throwWhenUnselected: 1
   _forceKinematicDisabled: 0
+--- !u!114 &3267118120681795643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2377516120060280580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96529749540918b429f74ec9a555651d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoTarget
+  title: Metal part
+  description: Grab it and place it on the snap zone.
