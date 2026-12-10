@@ -276,7 +276,7 @@
     },
     "com.unity.xr.core-utils": {
       "version": "6.0.0",
-      "depth": 3,
+      "depth": 1,
       "source": "builtin",
       "dependencies": {
         "com.unity.modules.xr": "1.0.0"
@@ -298,7 +298,7 @@
     },
     "com.unity.xr.legacyinputhelpers": {
       "version": "6.0.0",
-      "depth": 4,
+      "depth": 1,
       "source": "builtin",
       "dependencies": {
         "com.unity.modules.xr": "1.0.0"
@@ -306,7 +306,7 @@
     },
     "com.unity.xr.management": {
       "version": "6.0.0",
-      "depth": 3,
+      "depth": 1,
       "source": "builtin",
       "dependencies": {
         "com.unity.modules.subsystems": "1.0.0",
@@ -314,6 +314,20 @@
         "com.unity.xr.core-utils": "2.2.1",
         "com.unity.xr.legacyinputhelpers": "2.1.11"
       }
+    },
+    "com.unity.xr.openxr": {
+      "version": "1.19.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.modules.xr": "1.0.0",
+        "com.unity.inputsystem": "1.6.3",
+        "com.unity.xr.core-utils": "2.3.0",
+        "com.unity.xr.management": "4.4.0",
+        "com.unity.modules.androidjni": "1.0.0",
+        "com.unity.xr.legacyinputhelpers": "2.1.2"
+      },
+      "url": "https://packages.unity.com"
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
